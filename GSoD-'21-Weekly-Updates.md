@@ -8,3 +8,6 @@ There was a Documentation meeting on Monday where we discussed about updating th
 
 ## Week 3 (31st May - 6th June 2021)
 Published my first GSoD blog on Medium and dev.to. Completed 90% of User Guide audit. 
+
+## Week 4 (7th - 13th June 2021)
+Attended Documentation team meeting where we discussed opening issues for the next phase. Opened issues #1 and #2 in my fork to discuss audit report findings. 
