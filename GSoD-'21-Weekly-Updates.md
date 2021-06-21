@@ -11,3 +11,6 @@ Published my first GSoD blog on Medium and dev.to. Completed 90% of User Guide a
 
 ## Week 4 (7th - 13th June 2021)
 Attended Documentation team meeting where we discussed opening issues for the next phase. Opened issues #1 and #2 in my fork to discuss audit report findings. 
+
+## Week 5 (14th - 20th June 2021)
+This week we continued discussion on which pages are to be restructured/rewritten. I opened issue #3 to discuss about the indexing documents. The other two documents do not need a refactor right now according to the discussions. I also finished up the PR #19128 to finish rewriting `Building the NumPy docs and API reference`. Next week I'll try to get a consensus on the Indexing documents and start working on that and the Broadcasting documents rewrite.
