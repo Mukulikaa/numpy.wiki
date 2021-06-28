@@ -14,3 +14,6 @@ Attended Documentation team meeting where we discussed opening issues for the ne
 
 ## Week 5 (14th - 20th June 2021)
 This week we continued discussion on which pages are to be restructured/rewritten. I opened issue #3 to discuss about the indexing documents. The other two documents do not need a refactor right now according to the discussions. I also finished up the PR #19128 to finish rewriting `Building the NumPy docs and API reference`. Next week I'll try to get a consensus on the Indexing documents and start working on that and the Broadcasting documents rewrite.
+
+## Week 6 (21st - 27th June 2021)
+We discussed about looking into the NumPy Random module docs in this week's documentation meeting. I worked on issue #19136 this week and closed issue #19313.
