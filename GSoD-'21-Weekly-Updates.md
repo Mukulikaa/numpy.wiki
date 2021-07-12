@@ -20,3 +20,6 @@ We discussed about looking into the NumPy Random module docs in this week's docu
 
 ## Week 7 (28th June - 4th July 2021)
 This week I worked on issues #14038 and #19136. The Broadcasting docs have been halfway merged. Next week I will add the SVGs and remove the remaining content from the orphan doc. I have finished the majority of the merge for the Indexing docs as well and will do review iterations next week.
+
+## Week 8 (5th - 11th July 2021)
+This week we discussed about moving the Indexing page entirely to the Fundamentals section. After finalising that, I will probably finish it up next week. I learnt how to use Inkscape and ported all the diagrams into the Broadcasting doc (#19369). Next week I have plans to start working on the Ufuncs docs (#16924).
