@@ -23,3 +23,6 @@ This week I worked on issues #14038 and #19136. The Broadcasting docs have been 
 
 ## Week 8 (5th - 11th July 2021)
 This week we discussed about moving the Indexing page entirely to the Fundamentals section. After finalising that, I will probably finish it up next week. I learnt how to use Inkscape and ported all the diagrams into the Broadcasting doc (#19369). Next week I have plans to start working on the Ufuncs docs (#16924).
+
+## Week 9 (12th - 18th July 2021)
+I moved the complete Indexing doc to the Fundamentals section and it is under further review. This week the Broadcasting doc PR got merged and I started work on the ufuncs doc issue (#16924). I also looked at some old issues to determine if they can be closed but they seem to require the addition of one/two lines of explanations in the docstrings. I also opened an issue (#19509) because the NumPy logo and favicon disappeared from devdocs. I later found out it is a version issue of Sphinx 4.10. 
