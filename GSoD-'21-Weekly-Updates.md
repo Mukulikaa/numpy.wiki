@@ -28,4 +28,4 @@ This week we discussed about moving the Indexing page entirely to the Fundamenta
 I moved the complete Indexing doc to the Fundamentals section and it is under further review. This week the Broadcasting doc PR got merged and I started work on the ufuncs doc issue (#16924). I also looked at some old issues to determine if they can be closed but they seem to require the addition of one/two lines of explanations in the docstrings. I also opened an issue (#19509) because the NumPy logo and favicon disappeared from devdocs. I later found out it is a version issue of Sphinx 4.10.
 
 ## Week 10 (19th - 25th July 2021)
-Completed the first part of the ufuncs PR and made a draft PR (#19516) for it. Also opened an issue () for adding the source link to functions defined in the C-extension modules. 
+Completed the first part of the ufuncs PR and made a draft PR (#19516) for it. Also opened an issue (#19520) for adding the source link to functions defined in the C-extension modules. Also added examples to complete the ufuncs basics document. 
