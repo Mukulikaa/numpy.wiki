@@ -29,3 +29,6 @@ I moved the complete Indexing doc to the Fundamentals section and it is under fu
 
 ## Week 10 (19th - 25th July 2021)
 Completed the first part of the ufuncs PR and made a draft PR (#19516) for it. Also opened an issue (#19520) for adding the source link to functions defined in the C-extension modules. I added examples later in the week to complete the ufuncs basics document. 
+
+## Week 11 (26th July - 1st August 2021)
+This week I studied the internal representation of arrays and opened a discussion issue for the Indexing how-to. I also planned out the blog that I'm going to publish next week. 
