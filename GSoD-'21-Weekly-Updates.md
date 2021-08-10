@@ -32,3 +32,6 @@ Completed the first part of the ufuncs PR and made a draft PR (#19516) for it. A
 
 ## Week 11 (26th July - 1st August 2021)
 This week I studied the internal representation of arrays and opened a discussion issue for the Indexing how-to. I also planned out the blog that I'm going to publish next week. 
+
+## Week 12 (2nd - 8th August 2021)
+This week in the documentation meeting we discussed rearranging the various documentation contribution docs and I opened an issue () to discuss. I removed the broadcasting section from the ufuncs document to complete my PR. This week I also read NumPy Internals for research on the new array internals doc. I ended the week by taking a session on GSoD for our local tech community - Bug Busters. The video is available on YouTube!
