@@ -35,3 +35,6 @@ This week I studied the internal representation of arrays and opened a discussio
 
 ## Week 12 (2nd - 8th August 2021)
 This week in the documentation meeting we discussed rearranging the various documentation contribution docs and I opened an issue () to discuss. I removed the broadcasting section from the ufuncs document to complete my PR. This week I also read NumPy Internals for research on the new array internals doc. I ended the week by taking a session on GSoD for our local tech community - Bug Busters. The video is available on YouTube!
+
+## Week 13 (9th - 15th August 2021)
+The ufuncs document got merged along with the document reorganization PR. Made some headway with the Copies and Views document and jotted down a couple of questions for the docs meeting.
