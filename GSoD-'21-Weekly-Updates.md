@@ -38,3 +38,9 @@ This week in the documentation meeting we discussed rearranging the various docu
 
 ## Week 13 (9th - 15th August 2021)
 The ufuncs document got merged along with the document reorganization PR. Made some headway with the Copies and Views document and jotted down a couple of questions for the docs meeting.
+
+## Week 14 (16th - 22nd August 2021)
+Fell sick this week and barely remember anything that happened. Worked on the Indexing PR to incorporate some feedback.
+
+## Week 15 (23rd - 30th August 2021)
+Finished up the Indexing PR and opened a draft PR for the copies and views document. Next week I will work on re-organizing the NumPy Internals and replace issue templates with forms.
