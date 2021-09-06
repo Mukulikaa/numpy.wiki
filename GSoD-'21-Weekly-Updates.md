@@ -44,3 +44,6 @@ Fell sick this week and barely remember anything that happened. Worked on the In
 
 ## Week 15 (23rd - 30th August 2021)
 Finished up the Indexing PR and opened a draft PR for the copies and views document. Next week I will work on re-organizing the NumPy Internals and replace issue templates with forms.
+
+## Week 16 (31st August - 5th September)
+Replaced issue templates with forms in the PR (#19814) and started working on the NumPy Internals reorganization. 
