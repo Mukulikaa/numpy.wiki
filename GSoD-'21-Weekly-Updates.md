@@ -47,3 +47,10 @@ Finished up the Indexing PR and opened a draft PR for the copies and views docum
 
 ## Week 16 (31st August - 5th September)
 Replaced issue templates with forms in the PR (#19814) and started working on the NumPy Internals reorganization. 
+
+## Week 17 (6th - 12th September)
+Finished up NumPy Internals reorganization (#19865) and replacing of github templates with forms (#19814). While working on NumPy Internals I found that the Array Mapping functions are missing from the C-API docs so I opened a PR to fix that the legacy way. Matti pointed out it was a good opportunity to explore Doxygen-Breathe so next step would be to do that! Also, received some comments on Copies and Views document which I will be addressing in the next week.
+
+## Week 18 (13th - 19th September)
+Starting out the week by planning to mentor a couple of new contributors during the PyCon India sprint. 
+
