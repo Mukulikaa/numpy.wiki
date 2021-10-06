@@ -54,3 +54,5 @@ Finished up NumPy Internals reorganization (#19865) and replacing of github temp
 ## Week 18 (13th - 19th September)
 Starting out the week by planning to mentor a couple of new contributors during the PyCon India sprint. 
 
+## Week 19 (20th - 26th September) and Week 20 (27th September - 3rd October)
+Mentored a couple of participants at the PyCon India Sprint. Working on the Indexing how-to and NumPy blog #2. Also planning a how-to navigate the codebase doc. Planning to finalize the tutorial topic in the coming two weeks.
