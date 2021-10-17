@@ -56,3 +56,6 @@ Starting out the week by planning to mentor a couple of new contributors during 
 
 ## Week 19 (20th - 26th September) and Week 20 (27th September - 3rd October)
 Mentored a couple of participants at the PyCon India Sprint. Working on the Indexing how-to and NumPy blog #2. Also planning a how-to navigate the codebase doc. Planning to finalize the tutorial topic in the coming two weeks.
+
+## Week 21 (3rd - 10th) and  Week 22 (11th - 17th October)
+Created the indexing how-to and addressed some comments on the views and copies doc. Also, reviewed a couple of doc PRs in an effort to engage more with the community! Next step is to write a tutorial for which I am going to put up a proposal soon.
