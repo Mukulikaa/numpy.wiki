@@ -62,3 +62,6 @@ Created the indexing how-to and addressed some comments on the views and copies 
 
 ## Week 23 (18th - 24th October)
 Received some feedback on the indexing how-to. Also planned to write a tutorial on Analysis of air pollution levels before and after lockdowns. 
+
+## Week 24 (25th - 31st October)
+The views and copies doc went in this week! Right now I'm working on the indexing howto and the tutorial. Also mentored at the PyData sprint this week and it was a novel experience. Also did some maintenance stuff.
