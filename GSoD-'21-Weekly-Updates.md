@@ -65,3 +65,6 @@ Received some feedback on the indexing how-to. Also planned to write a tutorial 
 
 ## Week 24 (25th - 31st October)
 The views and copies doc went in this week! Right now I'm working on the indexing howto and the tutorial. Also mentored at the PyData sprint this week and it was a novel experience. Also did some maintenance stuff.
+
+## Week 25 (1st - 7th November)
+Worked on the indexing howto this week and planned the tutorial. Started work on the case study as well. This is the final stretch!
